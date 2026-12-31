@@ -1,0 +1,29 @@
+"plot_id","plot_nr","block","treatment_id","treatment_crops","cropping_system","crop_species","harvest_date","grain_yield","grain_moisture","residue_yield","residue_n"
+"COBRA_BO_11_1",4,"1","COBRA_DIVE_11","peas","monocropping","Peas",2014-07-25,2.03310344827586,16.1333333333333,2.4487,0.830856666666667
+"COBRA_BO_11_2",7,"2","COBRA_DIVE_11","peas","monocropping","Peas",2014-07-25,1.81655172413793,16.9333333333333,2.656,0.69522
+"COBRA_BO_11_3",14,"3","COBRA_DIVE_11","peas","monocropping","Peas",2014-07-25,1.54709677419355,16.3666666666667,2.6322,0.566773333333333
+"COBRA_BO_11_4",16,"4","COBRA_DIVE_11","peas","monocropping","Peas",2014-07-25,2.00330578512397,18.3,3.359,1.35563333333333
+"COBRA_BO_12_1",5,"1","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,0.63855737704918,13.5,0.5521,0.8872
+"COBRA_BO_12_1",5,"1","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,1.78793442622951,14.8666666666667,3.0004,0.725473333333333
+"COBRA_BO_12_2",6,"2","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,0.913573770491803,12.7666666666667,0.6309,0.71288
+"COBRA_BO_12_2",6,"2","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,1.88983606557377,14.2,2.8041,0.7033
+"COBRA_BO_12_3",15,"3","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,0.624131147540984,13.8333333333333,0.4648,0.651583333333333
+"COBRA_BO_12_3",15,"3","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,1.88498360655738,15.2666666666667,2.0706,0.799143333333333
+"COBRA_BO_12_4",17,"4","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,0.643333333333333,13.9333333333333,1.2116,0.667743333333333
+"COBRA_BO_12_4",17,"4","COBRA_DIVE_12","peas; spring barley","intercropping","Cash crop mixed intercrop",2014-07-25,2.34333333333333,15.4,3.0505,0.67314
+"COBRA_BO_3_1",1,"1","COBRA_DIVE_3","faba beans","monocropping","Broad and field beans",2014-07-25,1.99747368421053,24.1333333333333,3.5095,1.5264
+"COBRA_BO_3_2",2,"2","COBRA_DIVE_3","faba beans","monocropping","Broad and field beans",2014-07-25,2.06361290322581,21.7333333333333,3.3658,1.15226666666667
+"COBRA_BO_3_3",12,"3","COBRA_DIVE_3","faba beans","monocropping","Broad and field beans",2014-07-25,2.39479674796748,21.8333333333333,3.4615,1.1458
+"COBRA_BO_3_4",19,"4","COBRA_DIVE_3","faba beans","monocropping","Broad and field beans",2014-07-25,2.07907438016529,21.3333333333333,3.9067,0.799015
+"COBRA_BO_4_1",3,"1","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,0,18.8,1.884,0.279103333333333
+"COBRA_BO_4_1",3,"1","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,0,21.5666666666667,1.3552,0.175933333333333
+"COBRA_BO_4_2",8,"2","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,0.814950819672131,22.2,2.442,0.99013
+"COBRA_BO_4_2",8,"2","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,0.308852459016393,19.7,1.637,0.294183333333333
+"COBRA_BO_4_3",18,"3","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,1.47136363636364,20.6,1.8847,1.2598
+"COBRA_BO_4_3",18,"3","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,0.632727272727273,17.25,1.4674,0.518703333333333
+"COBRA_BO_4_4",20,"3","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,0.89856,22.8,1.421,1.15788666666667
+"COBRA_BO_4_4",20,"3","COBRA_DIVE_4","faba beans; spring wheat","intercropping","Cash crop mixed intercrop",2014-07-25,0.724608,19.15,1.5055,0.561263333333333
+"COBRA_BO_7_1",9,"1","COBRA_DIVE_7","peas","monocropping","Peas",2014-07-25,2.4087868852459,17.8666666666667,5.0029,0.96586
+"COBRA_BO_7_2",10,"2","COBRA_DIVE_7","peas","monocropping","Peas",2014-07-25,2.91530578512397,16.5,3.6399,0.86199
+"COBRA_BO_7_3",11,"3","COBRA_DIVE_7","peas","monocropping","Peas",2014-07-25,2.89161290322581,16.9,3.9004,0.870286666666667
+"COBRA_BO_7_4",13,"3","COBRA_DIVE_7","peas","monocropping","Peas",2014-07-25,2.66666666666667,16.4333333333333,2.4898,1.421
