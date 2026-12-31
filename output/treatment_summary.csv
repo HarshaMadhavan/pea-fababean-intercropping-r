@@ -1,0 +1,6 @@
+"treatment_id","treatment_crops","cropping_system","n_plots","mean_grain","sd_grain","mean_residue","mean_res_n"
+"COBRA_DIVE_11","peas","monocropping",4,1.85001443293283,0.223531270781702,2.773975,0.862120833333332
+"COBRA_DIVE_12","peas; spring barley","intercropping",4,2.68142076502732,0.259958029215535,3.44625,0.727557916666666
+"COBRA_DIVE_3","faba beans","monocropping",4,2.13373942889228,0.177599994529633,3.560875,1.15587041666667
+"COBRA_DIVE_4","faba beans; spring wheat","intercropping",4,1.21276554694486,0.902146631043285,3.3992,0.654625416666667
+"COBRA_DIVE_7","peas","monocropping",4,2.72059306006559,0.236144008756598,3.75825,1.02978416666667

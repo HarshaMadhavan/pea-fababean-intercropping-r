@@ -1,0 +1,21 @@
+"plot_id","plot_nr","block","treatment_id","treatment_crops","cropping_system","total_grain_yield","total_residue_yield","mean_residue_n"
+"COBRA_BO_11_1",4,"1","COBRA_DIVE_11","peas","monocropping",2.03310344827586,2.4487,0.830856666666667
+"COBRA_BO_11_2",7,"2","COBRA_DIVE_11","peas","monocropping",1.81655172413793,2.656,0.69522
+"COBRA_BO_11_3",14,"3","COBRA_DIVE_11","peas","monocropping",1.54709677419355,2.6322,0.566773333333333
+"COBRA_BO_11_4",16,"4","COBRA_DIVE_11","peas","monocropping",2.00330578512397,3.359,1.35563333333333
+"COBRA_BO_12_1",5,"1","COBRA_DIVE_12","peas; spring barley","intercropping",2.42649180327869,3.5525,0.806336666666666
+"COBRA_BO_12_2",6,"2","COBRA_DIVE_12","peas; spring barley","intercropping",2.80340983606557,3.435,0.70809
+"COBRA_BO_12_3",15,"3","COBRA_DIVE_12","peas; spring barley","intercropping",2.50911475409836,2.5354,0.725363333333333
+"COBRA_BO_12_4",17,"4","COBRA_DIVE_12","peas; spring barley","intercropping",2.98666666666666,4.2621,0.670441666666666
+"COBRA_BO_3_1",1,"1","COBRA_DIVE_3","faba beans","monocropping",1.99747368421053,3.5095,1.5264
+"COBRA_BO_3_2",2,"2","COBRA_DIVE_3","faba beans","monocropping",2.06361290322581,3.3658,1.15226666666667
+"COBRA_BO_3_3",12,"3","COBRA_DIVE_3","faba beans","monocropping",2.39479674796748,3.4615,1.1458
+"COBRA_BO_3_4",19,"4","COBRA_DIVE_3","faba beans","monocropping",2.07907438016529,3.9067,0.799015
+"COBRA_BO_4_1",3,"1","COBRA_DIVE_4","faba beans; spring wheat","intercropping",0,3.2392,0.227518333333333
+"COBRA_BO_4_2",8,"2","COBRA_DIVE_4","faba beans; spring wheat","intercropping",1.12380327868852,4.079,0.642156666666666
+"COBRA_BO_4_3",18,"3","COBRA_DIVE_4","faba beans; spring wheat","intercropping",2.10409090909091,3.3521,0.889251666666667
+"COBRA_BO_4_4",20,"3","COBRA_DIVE_4","faba beans; spring wheat","intercropping",1.623168,2.9265,0.859575000000002
+"COBRA_BO_7_1",9,"1","COBRA_DIVE_7","peas","monocropping",2.4087868852459,5.0029,0.96586
+"COBRA_BO_7_2",10,"2","COBRA_DIVE_7","peas","monocropping",2.91530578512397,3.6399,0.86199
+"COBRA_BO_7_3",11,"3","COBRA_DIVE_7","peas","monocropping",2.89161290322581,3.9004,0.870286666666667
+"COBRA_BO_7_4",13,"3","COBRA_DIVE_7","peas","monocropping",2.66666666666667,2.4898,1.421

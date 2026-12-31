@@ -1,0 +1,27 @@
+{
+    "id": "F92F77A1",
+    "path": "~/GitHub/pea-fababean-intercropping-r/scripts/03_analysis.R",
+    "project_path": "scripts/03_analysis.R",
+    "type": "r_source",
+    "hash": "1265732815",
+    "contents": "",
+    "dirty": false,
+    "created": 1798721485207.0,
+    "source_on_save": false,
+    "relative_order": 3,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "73,81",
+        "scrollLine": "59"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1798721884,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1798721884912,
+    "read_only": false,
+    "read_only_alternatives": []
+}
